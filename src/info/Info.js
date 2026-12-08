@@ -1,6 +1,7 @@
 import self from "../img/self.png"
+import khutSareeWatcher from "../img/khut-saree-watcher.png"
 
-export let colors = ["rgb(0,255,164)", "rgb(166,104,255)"];
+export let colors = ["rgb(255,150,70)", "rgb(166,104,255)"];
 
 export const info = {
     firstName: "Sabid",
@@ -100,7 +101,7 @@ export const info = {
             tech: ['python', 'beautifulsoup', 'github actions', 'smtp'],
             source: "https://github.com/hossainsabid/khut-saree-watcher",
             live: null, // add a link here if a project has a live demo
-            image: null // optional: import a screenshot at the top of this file and put it here
+            image: khutSareeWatcher
         }
     ]
 }
