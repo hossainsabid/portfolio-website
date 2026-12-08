@@ -1,38 +1,32 @@
 import self from "../img/self.png"
-import mock1 from "../img/mock1.png"
-import mock2 from "../img/mock2.png"
-import mock3 from "../img/mock3.png"
-import mock4 from "../img/mock4.png"
-import mock5 from "../img/mock5.png"
 
 export let colors = ["rgb(0,255,164)", "rgb(166,104,255)"];
 
 export const info = {
     firstName: "Sabid",
     lastName: "Hossain",
-    initials: "sh", 
+    initials: "sh",
     position: "A Full Stack Developer",
-    selfPortrait: self, 
-    gradient: `-webkit-linear-gradient(135deg, ${colors})`, // don't change this either
+    selfPortrait: self,
+    gradient: `-webkit-linear-gradient(135deg, ${colors})`, // don't change this
     baseColor: colors[0],
-    miniBio: [ // these are just some "tidbits" about yourself. You can look at mine https://paytonjewell.github.io/#/ for an example if you'd like
+    miniBio: [
         {
             emoji: '📍',
-            text: 'Based in York, England'
+            text: 'Based in Leeds, England'
         },
         {
             emoji: "💼",
-            text: "Final Year CompSci Student"
+            text: "2nd Year Computer Science (Artificial Intelligence) Student"
         },
         {
             emoji: "🏫",
-            text: "University of York"
+            text: "University of Leeds"
         },
         {
             emoji: "📧",
-            text: "contact@sabidhossain.com"
+            text: "shabid.hossain@outlook.com"
         }
-        
     ],
     socials: [
         {
@@ -55,16 +49,26 @@ export const info = {
             icon: "fa fa-linkedin",
             label: 'linkedin'
         },
-
-
     ],
-    bio: "Hello! I'm Sabid. I'm a final year computer science student. I enjoy hikes in the English countryside. I'm a big fan of the outdoors. I'm also a big fan of the indoors. I'm a big fan of everything. I'm a big fan of being a fan. I'm a big fan of being a big fan. I'm a big fan of being a big fan of being a big fan... ",
-    skills:
+    bio: "Hello! I'm Sabid, a second-year Computer Science (Artificial Intelligence) student at the University of Leeds. " +
+        "I enjoy building practical software, from backend services in Kotlin and Ktor to small Python tools that automate " +
+        "everyday tasks, and I'm especially interested in how AI can make software smarter and more useful. " +
+        "I like working close to the metal in C and C++ just as much as I like shipping something people can use. " +
+        "Away from the keyboard you'll find me gaming, editing videos, following Formula 1 or cooking something spicy.",
+    skills: [
         {
-            proficientWith: ['javascript', 'react', 'git', 'java', 'github', 'html5', 'css3', 'python'],
-            exposedTo: ['nodejs', 'figma', 'c++']
+            heading: 'Proficient With: Languages',
+            items: ['python', 'java', 'kotlin', 'c', 'c++', 'javascript', 'html5', 'css3']
+        },
+        {
+            heading: 'Proficient With: Frameworks & Tools',
+            items: ['ktor', 'git', 'github', 'github actions']
+        },
+        {
+            heading: 'Exposed To',
+            items: ['react', 'nodejs', 'beautifulsoup', 'figma']
         }
-    ,
+    ],
     hobbies: [
         {
             label: 'rainbow6siege',
@@ -82,39 +86,21 @@ export const info = {
             label: 'cooking',
             emoji: '🌶'
         }
-// Same as above, change the emojis to match / relate to your hobbies or interests.
-// You can also remove the emojis if you'd like, I just think they look cute :P
     ],
-    portfolio: [ // This is where your portfolio projects will be detailed
+    portfolioNote: "Thank you for visiting! This page is still under construction, so the projects below are only a " +
+        "small selection of my recent work and do not yet reflect my full portfolio. I'm adding more projects " +
+        "regularly, so please check back soon.",
+    portfolio: [
         {
-            title: "Project 1",
-            live: "https://paytonpierce.dev", //this should be a link to the live version of your project, think github pages, netlify, heroku, etc. Or your own domain, if you have it.
-            source: "https://github.com/paytonjewell", // this should be a link to the **repository** of the project, where the code is hosted.
-            image: mock1
-        },
-        {
-            title: "Project 2",
-            live: "https://paytonpierce.dev",
-            source: "https://github.com/paytonjewell",
-            image: mock2
-        },
-        {
-            title: "Project 3",
-            live: "https://paytonpierce.dev",
-            source: "https://github.com/paytonjewell",
-            image: mock3
-        },
-        {
-            title: "Project 4",
-            live: "https://paytonpierce.dev",
-            source: "https://github.com/paytonjewell",
-            image: mock4
-        },
-        {
-            title: "Project 5",
-            live: "https://paytonpierce.dev",
-            source: "https://github.com/paytonjewell",
-            image: mock5
+            title: "Khut Saree Watcher",
+            description: "A restock alert bot for an online saree shop. It scans every page of the shop's saree " +
+                "section, remembers each product's stock status, and emails a list of recipients as soon as a " +
+                "watched saree goes from Sold Out to available. It runs entirely on GitHub Actions on a schedule, " +
+                "so it needs no server.",
+            tech: ['python', 'beautifulsoup', 'github actions', 'smtp'],
+            source: "https://github.com/hossainsabid/khut-saree-watcher",
+            live: null, // add a link here if a project has a live demo
+            image: null // optional: import a screenshot at the top of this file and put it here
         }
     ]
 }
