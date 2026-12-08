@@ -31,7 +31,7 @@ export const info = {
     ],
     socials: [
         {
-            link: "https://www.facebook.com/sabidhossain.ac.uk/",
+            link: "https://www.facebook.com/sabidhossain.me/",
             icon: 'fa fa-facebook',
             label: 'facebook'
         },
