@@ -1,8 +1,9 @@
 import self from "../img/self.png"
 import khutSareeWatcher from "../img/khut-saree-watcher.png"
-
+import unileedsApp from "../img/unileeds-app.png"
+ 
 export let colors = ["rgb(255,150,70)", "rgb(166,104,255)"];
-
+ 
 export const info = {
     firstName: "Sabid",
     lastName: "Hossain",
@@ -102,6 +103,18 @@ export const info = {
             source: "https://github.com/hossainsabid/khut-saree-watcher",
             live: null, // add a link here if a project has a live demo
             image: khutSareeWatcher
+        },
+        {
+            title: "UniLeeds App Replacement",
+            description: "A lightweight web version of the University of Leeds student app, built for the COMP2850 " +
+                "Software Engineering module. Students see a timetable of lectures and personal to-dos that they can " +
+                "filter by weekday and search by module or room. When a lecture is added, moved or cancelled, the " +
+                "Kotlin and Ktor backend automatically sends a notification that lists exactly what changed. It also " +
+                "has unread counts, dark mode and a responsive layout, and is covered by automated integration tests.",
+            tech: ['kotlin', 'ktor', 'rest api', 'javascript', 'html5', 'css3', 'gradle'],
+            source: null, // add the GitHub link here once the repo is public
+            live: null,
+            image: unileedsApp
         }
     ]
 }
